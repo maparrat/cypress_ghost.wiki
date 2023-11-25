@@ -7,7 +7,7 @@
 
 Vamos a intentar iniciar session con correos aleatorios y esperar que no podamos entrar con un mensaje There is no user with that email address.
 
-#En esta estrategia vamos a usar datos aleatorios
+# En esta estrategia vamos a usar datos aleatorios
 Vamos a enviar correos y contraseñas con datos aleatorios y esperar There is no user with that email address.
 
 
