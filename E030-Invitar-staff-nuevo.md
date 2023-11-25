@@ -11,3 +11,11 @@ PDT: Esta prueba tiene sentido si es la primera vez que se invita dicho usuario 
 En esta estrategia vamos a registrar correos aleatorios pero que sabemos que son correos validos
 esto lo hacemos con faker .email()
 ![image](https://github.com/maparrat/cypress_ghost/assets/53950824/9f99d943-7494-459c-a11a-865ffcf2543d)
+
+
+# Estrategia datos totalmente aleatorios
+
+En esta vamos a llenar el campo email con un dato totalmente aleatorio con faker. y debemos esperar este comprotamiento
+
+![image](https://github.com/maparrat/cypress_ghost/assets/53950824/d1606335-9cd7-40de-b777-46ef2838548b)
+
