@@ -1,3 +1,9 @@
+En esta serie de pruebas vamos a modificar la informacion del usuario 
+
+![image](https://github.com/maparrat/cypress_ghost/assets/53950824/db11b5f8-a397-4b2c-8cb1-963fb1632c5f)
+
+la logica se mantiene para cada campo :
+
 # En esta prueba vamos a usar datos conocidos 
 
 Vamos a cambiar el nombre del usuario a nuevoNombreDeUsuario
