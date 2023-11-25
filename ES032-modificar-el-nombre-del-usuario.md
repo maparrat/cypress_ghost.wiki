@@ -1,0 +1,24 @@
+# En esta prueba vamos a usar datos conocidos 
+
+Vamos a cambiar el nombre del usuario a nuevoNombreDeUsuario
+
+pdt: para que la prueba funcione debe existir el slug 
+
+![image](https://github.com/maparrat/cypress_ghost/assets/53950824/af0c1e09-6f32-48bb-b1ef-c96fea29810e)
+
+# En esta preuba vamos a usar datos validos pero aleatorios 
+
+Vamos a remplazar el nombre por nombres validos de faker 
+
+pdt: para que la prueba funcione debe existir el slug 
+
+![image](https://github.com/maparrat/cypress_ghost/assets/53950824/af0c1e09-6f32-48bb-b1ef-c96fea29810e)
+
+
+# En esta preuba vamos a usar datos aleatorios 
+
+Vamos a remplazar por cadenas de texto aleatorias
+
+pdt: para que la prueba funcione debe existir el slug 
+
+![image](https://github.com/maparrat/cypress_ghost/assets/53950824/af0c1e09-6f32-48bb-b1ef-c96fea29810e)
