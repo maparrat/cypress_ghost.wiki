@@ -2,7 +2,7 @@ Como empezar.
 #Prerequisitos
 1. Instalar Ghost version: 5.68.0 
 2. Desplegarlo en el puerto http://localhost:2368/
-3. Crear el usuario administrador con usermail: miguel1999parra@gmail.com y password :zbyHRuEWC6j.m*_
+3. Crear el usuario administrador con usermail: miguel1999parra@gmail.com y password :zbyHRuEWC6j.m*_a
 # Como ejecutarlo
 1. Clona el repositorio
 2. Ejecutar : npm run cypress:open
