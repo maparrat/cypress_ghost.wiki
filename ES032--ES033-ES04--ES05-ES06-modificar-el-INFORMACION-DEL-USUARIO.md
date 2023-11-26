@@ -28,3 +28,10 @@ Vamos a remplazar por cadenas de texto aleatorias
 pdt: para que la prueba funcione debe existir el slug 
 
 ![image](https://github.com/maparrat/cypress_ghost/assets/53950824/af0c1e09-6f32-48bb-b1ef-c96fea29810e)
+
+
+
+Modificando el campo de la contraseña se encontro no retorna ningun mensaje de error al subir la misma contraseña.
+
+![image](https://github.com/maparrat/cypress_ghost/assets/53950824/bde4d6e6-b99a-44c8-8cef-1512aa6287eb)
+ 
