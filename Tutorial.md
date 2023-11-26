@@ -22,4 +22,6 @@ Como empezar.
 
 ![image](https://github.com/maparrat/cypress_ghost/assets/53950824/b46d79e5-84aa-47c2-a81f-29ba86d900dd)
 
- 
+# video
+
+https://youtu.be/dVg8i1OOkB8
