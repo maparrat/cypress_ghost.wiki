@@ -19,3 +19,7 @@ En esta vamos a llenar el campo email con un dato totalmente aleatorio con faker
 
 ![image](https://github.com/maparrat/cypress_ghost/assets/53950824/d1606335-9cd7-40de-b777-46ef2838548b)
 
+#VIDEO
+https://youtu.be/dVg8i1OOkB8
+
+
